@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Still · Cinema subtitles</title>
+<meta name="theme-color" content="#100f0e">
+<link rel="stylesheet" href="style.css?v=7">
+<script defer src="engine.js?v=7"></script><script defer src="translations.js?v=7"></script><script defer src="demo.js?v=7"></script><script defer src="part3.js?v=7"></script><script defer src="player.js?v=7"></script>
+</head>
+<body>
+<svg style="position:absolute;width:0;height:0" aria-hidden="true"><defs>
+<symbol id="moon" viewBox="0 0 24 24"><path d="M21 14a9.3 9.3 0 0 1-11-11A9.3 9.3 0 1 0 21 14Z"/></symbol>
+<symbol id="play" viewBox="0 0 24 24"><path d="M6 4Q6 2 8 3L21 11Q22 12 21 13L8 21Q6 22 6 20Z" fill="currentColor" stroke="none"/></symbol>
+<symbol id="pause" viewBox="0 0 24 24"><path d="M8 5V19M16 5V19" stroke-width="4"/></symbol>
+<symbol id="gear" viewBox="0 0 24 24"><path d="M3 7H8M13 7H21M3 17H13M18 17H21"/><circle cx="10" cy="7" r="2.5"/><circle cx="15" cy="17" r="2.5"/></symbol>
+<symbol id="cc" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="4"/><path d="M6 11h3m3 0h6M6 15h7m3 0h2"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="M6 6l12 12M6 18L18 6"/></symbol>
+<symbol id="expand" viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5M4 15v5h5m6 0h5v-5"/></symbol>
+<symbol id="help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M9 9a3 3 0 1 1 4.5 2.6Q12 12.5 12 14M12 17v.1"/></symbol>
+</defs></svg>
+<div id="home">
+<header><div class="brand"><svg viewBox="0 0 38 32"><path d="M2 25h34M3 20h32M5 15h28M8 10h22M13 5h12" stroke-width="3"/></svg>STILL</div><nav><button data-open="guide" aria-label="How to use Still"><svg><use href="#help"/></svg></button><button data-open="prefs" aria-label="Display and sound"><svg><use href="#gear"/></svg></button></nav></header>
+<main>
+<section class="poster">
+<svg class="art" viewBox="0 0 520 520" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+<defs>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#1b1819"/><stop offset=".37" stop-color="#663827"/><stop offset=".62" stop-color="#de7542"/><stop offset="1" stop-color="#231b17"/></linearGradient>
+<radialGradient id="halo"><stop stop-color="#ffb448" stop-opacity=".5"/><stop offset="1" stop-color="#ef5931" stop-opacity="0"/></radialGradient>
+<linearGradient id="sun" x2="0" y2="1"><stop stop-color="#ffd993"/><stop offset="1" stop-color="#f67432"/></linearGradient>
+<linearGradient id="ridge"><stop stop-color="#240f0c"/><stop offset=".7" stop-color="#7c3018"/><stop offset="1" stop-color="#cd6134"/></linearGradient>
+<filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".61" numOctaves="3" stitchTiles="stitch"/></filter>
+</defs>
+<path fill="url(#sky)" d="M0 0h520v520H0z"/>
+<circle cx="294" cy="220" r="286" fill="url(#halo)"/>
+<circle cx="294" cy="220" r="116" fill="url(#sun)"/>
+<g fill="none" stroke="#fdd096" stroke-width=".7" opacity=".52"><circle cx="294" cy="220" r="137"/><circle cx="294" cy="220" r="144" stroke-dasharray="1 9"/><path d="M294 34V96M289 65h10"/></g>
+<circle fill="#ffe1b3" cx="294" cy="52" r="3"/>
+<path fill="#aa4a2d" d="M0 211Q95 252 137 246T270 270Q370 303 520 204V520H0Z"/>
+<path fill="#803523" d="M0 244Q61 274 116 271T240 287Q386 310 520 240V520H0Z"/>
+<path fill="#e88a4d" d="M0 289Q130 258 232 295Q347 322 520 230V520H0Z"/>
+<path fill="url(#ridge)" d="M0 293Q99 259 222 294C332 330 410 251 520 233V520H0Z"/>
+<path fill="#421f16" d="M520 240Q421 263 381 301C317 352 115 308 0 295V520H520Z"/>
+<path fill="#ed924f" d="M-20 240C154 254 109 349 502 350L0 433Z"/>
+<path fill="#1a1311" d="M-20 241C151 255 112 354 499 350L520 520H0Z"/>
+<path fill="#b35430" d="M520 278Q429 300 361 325C257 365 187 371 0 381V520H520Z"/>
+<path fill="#120f0e" d="M520 279Q436 299 363 326C266 366 259 399 0 397V520H520Z"/>
+<path filter="url(#grain)" d="M0 0H520V520H0Z" opacity=".17" style="mix-blend-mode:screen"/>
+</svg>
+<div class="movie"><div class="tag" id="tag">ENGLISH SUBTITLES</div><h1 id="movie">After sunset</h1></div>
+</section>
+<section class="panel">
+<div class="tabs"><button id="quick" aria-pressed="true">Quick test</button><button id="three" aria-pressed="false">Part Three</button><button id="long" aria-pressed="false">Your film</button></div>
+<div id="loadPanel" hidden>
+<h2>Dune: Part Three</h2>
+<p id="loadState" role="status">Loading subtitles…</p>
+<button class="link" id="retry3" hidden>Try again</button>
+<p id="fallback3" hidden>Or <a id="direct3" target="_blank" rel="noreferrer">download the English file</a> and choose Load another film below. Still will recognise it and add spoken translations automatically.</p>
+</div>
+<div id="test">
+<h2>Practise syncing by touch</h2>
+<div class="sampleCard"><svg><use href="#cc"/></svg><span id="testTitle">After sunset</span><time id="testWindow">00:00 – 00:45</time></div>
+<p id="instruction"><strong id="testAt">Try a 45-second scene.</strong> Hold the screen to see nearby lines. Drag up to a later line or down to an earlier one.</p>
+<p class="tip">Release to play from the highlighted line.</p>
+</div>
+<div id="files" hidden>
+<h2>Full English subtitles</h2>
+<div class="readyTrack" id="readyTrack">
+<svg><use href="#cc"/></svg><div><strong id="trackTitle">Dune: Part Three</strong><small id="trackDetails">890 English lines · 193 spoken translations</small></div>
+</div>
+<label class="upload" id="customBrowse" hidden><span>English dialogue <small id="einfo">Choose a full .srt file</small></span><b>Browse</b><input type="file" id="english"></label>
+<p id="fileMsg" role="status"></p>
+<div class="line"><button class="link" id="from">Start at 00:00</button><button class="link" id="cue" hidden>Cue first line</button><button class="link" id="clear">Clear file</button></div>
+</div>
+<div class="soundRow" id="soundRow">
+<button class="link" id="soundSetup" data-open="prefs">Spoken translations · Off</button>
+<button class="link" id="mixedTest" hidden>Try at 18:03</button>
+</div>
+<button id="start" class="primary"><svg><use href="#play"/></svg><span>Start test</span></button>
+<div class="footnote" id="note">Tap the subtitle area for controls.</div>
+</section></main>
+<footer><label class="otherFilm" id="otherFilm">Load another film<input type="file" id="otherFile" aria-label="Load another film"></label><button class="link" data-open="guide">How it works</button></footer>
+</div>
+<section id="stage" hidden>
+<div id="surface" aria-label="Hold and slide to select dialogue">
+<div id="line" aria-live="off"></div>
+<div id="picker" hidden>
+<div id="holdHead"><svg><use href="#pause"/></svg>Paused <time id="holdTime"></time></div>
+<div id="dialogue"></div>
+<div id="holdHint">Release to play from this line</div>
+</div></div>
+<div id="controls">
+<div class="line"><button id="back" aria-label="Close player"><svg><use href="#close"/></svg></button><button id="clock"><span id="digits">00:00</span><small id="offset"></small></button><div class="line"><button data-open="prefs" aria-label="Display and sound"><svg><use href="#gear"/></svg></button><button id="expandBtn" aria-label="Full screen"><svg><use href="#expand"/></svg></button></div></div>
+<div id="bar"><input aria-label="Film position" id="scrub" type="range" min="0" max="3600" step=".1">
+<div class="row"><button id="prev" title="Previous line">Prev</button><button id="toggle" aria-label="Pause"><svg><use href="#pause"/></svg></button><button id="next">Next</button></div>
+<div class="row statusBar"><button id="wakeState" aria-live="polite">Checking…</button><button id="hide">Hide menu</button></div></div>
+</div>
+<div id="dock" role="group" aria-label="Subtitle timing and blackout"><button id="minus" aria-label="−0.5s, delay subtitles">−0.5s</button><button id="blackout"><svg><use href="#moon"/></svg>Blackout</button><button id="plus" aria-label="+0.5s, advance subtitles">+0.5s</button></div>
+<div id="toast" role="status"></div>
+<button id="shade" hidden aria-label="Show subtitles"></button>
+</section>
+<dialog id="guide"><button class="x" aria-label="Close"><svg><use href="#close"/></svg></button><h2>How to use Still</h2>
+<p>Play the film on another screen. Still shows every line on your phone and can speak just the translations.</p>
+<h3>Set up two English SRT files</h3>
+<ol>
+<li>Choose <strong>Your film</strong>. Under <strong>English dialogue</strong>, tap <strong>Browse</strong> and select the full file. It must include the translated lines. It sets the clock for both text and speech.</li>
+<li>Tap <strong>Spoken translations</strong>. Under <strong>Forced English</strong>, tap <strong>Browse</strong> and select the shorter file containing only the words you want to hear.</li>
+<li>Check the match count. Still matches words in order, ignoring the shorter file’s times. Missing or ambiguous lines stay silent. If few lines match, compare the wording in the two files.</li>
+<li>Connect headphones. Enable <strong>Read translations only</strong>, tap <strong>Test voice</strong>, then <strong>Done</strong> and <strong>Start film</strong>. Speech is generated live and switches off on reload.</li>
+</ol>
+<p>For practice, load the full and forced files in the examples folder. All nine lines appear, but only the lines at 00:08 and 00:26 are spoken.</p>
+<h3>Catch the next line</h3><p>Hold the subtitle area to pause. The middle row shows the current line or, in a gap, the next one. Slide up for later lines or down for earlier ones. Wait with your thumb still. Lift it as the actor starts speaking to play from the beginning of that line.</p>
+<h3>Part Three</h3><p>This shortcut downloads the <a href="https://thesubtitledb.org/subtitle/14267406-dune-part-three-en" target="_blank" rel="noreferrer">full track</a> once and already knows which 193 lines the <a href="https://thesubtitledb.org/subtitle/14272225-dune-part-three-en" target="_blank" rel="noreferrer">forced track</a> selects. Just enable speech. Check the timing before going to the cinema.</p>
+<h3>Blackout</h3><p>Tap Blackout below the subtitles. Tap anywhere to show the subtitles again. The clock and any enabled speech continue unless paused. The B key also toggles blackout.</p>
+<p>Still asks your browser to keep the screen awake, including during blackout. Look for Awake in the playback controls. If it says Retry, tap it. Power saving can override this. For a completely black screen, use full screen.</p>
+<h3>Fine-tune</h3><p>If subtitles appear late, tap +0.5s to advance them. If early, tap −0.5s to delay them. Tap the subtitle area for controls, then tap the clock to jump to a time. Choosing a new line resets your adjustments.</p>
+<p>Keep the tab open. In a cinema, check that the venue allows a personal display.</p>
+<button class="primary done">Got it</button></dialog>
+<dialog id="prefs"><button class="x" aria-label="Close"><svg><use href="#close"/></svg></button><h2>Display & sound</h2>
+<div id="preview">Across the sand</div>
+<label>Text size <input id="size" type="range" min="18" max="52" value="30"></label>
+<label>Text brightness <input id="light" type="range" min="6" max="100" value="64"></label>
+<label class="line">Vibrate at the start of a scene<input type="checkbox" id="buzz"></label>
+<div class="soundPanel">
+<label class="line">Read translations only<input type="checkbox" id="voice" autocomplete="off"></label>
+<small id="voiceInfo" role="status"></small>
+<div id="pairing" hidden>
+<label class="upload"><span>Forced English <small id="forcedName">Translations only · .srt</small></span><b>Browse</b><input type="file" id="forced"></label>
+<button class="link" id="clearForced" hidden>Remove forced file</button>
+</div>
+<small id="voiceAlert" role="alert"></small>
+<button class="link" id="testVoice">Test voice</button>
+<small id="audioHelp">Connect headphones first. Audio can play through the phone speaker. Your device may use a cloud voice. Speech switches off on reload.</small>
+</div>
+<button class="primary done">Done</button></dialog>
+<dialog id="seek"><button class="x" aria-label="Close"><svg><use href="#close"/></svg></button><h2>Film position</h2><form id="timeForm"><input aria-label="Film time" type="text" id="position" placeholder="hh:mm:ss" autocomplete="off"><p id="timeNote"></p><button class="primary">Set time</button></form></dialog>
+<dialog id="finish"><h2 id="finished">Test complete</h2><p id="report"></p><button class="primary" id="again">Replay</button><button id="return">Back to setup</button></dialog>
+<dialog id="cueBox"><button class="x" aria-label="Close"><svg><use href="#close"/></svg></button><h2>Start on this line</h2>
+<p id="whichCue"></p><div id="anchor"></div>
+<p>Tap when this line begins in the film. The subtitle clock will start from here.</p>
+<button class="primary" id="goCue"><svg><use href="#play"/></svg>Start now</button>
+<button class="link" id="laterCue">Use next line</button></dialog>
+</body></html>

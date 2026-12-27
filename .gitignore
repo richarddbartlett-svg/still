@@ -1,0 +1,13 @@
+*.srt
+*.vtt
+*.ass
+*.mkv
+*.mp4
+*.zip
+*.tar.gz
+.env*
+.openai/
+.DS_Store
+node_modules/
+!examples/after-sunset.full.en.srt
+!examples/after-sunset.forced.en.srt
