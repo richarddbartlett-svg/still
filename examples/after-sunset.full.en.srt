@@ -1,0 +1,35 @@
+1
+00:00:00,000 --> 00:00:03,800
+The tide is coming in.
+
+2
+00:00:04,500 --> 00:00:07,400
+What did the boatman say?
+
+3
+00:00:08,000 --> 00:00:12,000
+Meet me by the last blue lamp.
+
+4
+00:00:14,000 --> 00:00:17,000
+Can you see it from here?
+
+5
+00:00:19,000 --> 00:00:22,000
+There, just past the pier.
+
+6
+00:00:23,000 --> 00:00:25,400
+Wait. He’s calling again.
+
+7
+00:00:26,000 --> 00:00:30,000
+Leave the basket on the shore.
+
+8
+00:00:32,000 --> 00:00:36,000
+But that’s our supper.
+
+9
+00:00:38,000 --> 00:00:44,000
+Then we’ll have to fish for it.
